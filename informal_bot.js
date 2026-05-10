@@ -1,7 +1,7 @@
 const { Client, GatewayIntentBits, EmbedBuilder } = require("discord.js");
 
 // ===================== KONFIGURACIJA =====================
-const TOKEN = "MTUwMzAwMTc0MTI4MzY4ODU4MA.Gt4CX7.wB51Ys-q-aNpgLIZrAeSpWeA9Pli-IKvdD3pU8";
+const TOKEN = process.env.TOKEN;
 const CHANNEL_ID = "1497258639940124694"; // Kao string sa navodnicima
 const EMOJI = "✅";
 const MAX_PLAYERS = 10;
