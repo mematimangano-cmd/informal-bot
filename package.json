@@ -1,0 +1,12 @@
+{
+  "name": "informal-bot",
+  "version": "1.0.0",
+  "description": "Discord bot za informal listu",
+  "main": "informal_bot.js",
+  "scripts": {
+    "start": "node informal_bot.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.14.1"
+  }
+}
